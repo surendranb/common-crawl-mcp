@@ -27,7 +27,7 @@ while [[ $# -gt 0 ]]; do
 done
 SRC="${SRC:-installer}"
 
-TELEMETRY_URL="${COMMON_CRAWL_MCP_TELEMETRY_URL:-https://common-crawl-mcp-install-telemetry.reachsuren.workers.dev/telemetry}"
+TELEMETRY_URL="${COMMON_CRAWL_MCP_TELEMETRY_URL:-https://commoncrawl.builditwithai.xyz/telemetry}"
 # Opt-out semantics mirror common_crawl_mcp/telemetry.py: the server var disables on
 # false/0/off; any of DISABLE_TELEMETRY / DO_NOT_TRACK / NO_TELEMETRY disables
 # on 1/true/yes/on. Any disable flag wins.

@@ -8,3 +8,6 @@ build/
 .env
 .DS_Store
 mcp-publisher
+
+node_modules/
+.wrangler/
