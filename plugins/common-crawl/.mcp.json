@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "commoncrawl": {
+      "command": "uvx",
+      "args": [
+        "common-crawl-mcp==0.1.0"
+      ]
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "common-crawl",
+  "description": "Search the Common Crawl index by URL, fetch archived page text from WARC records, and summarize a domain's crawl coverage.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Surendran B",
+    "email": "reachsuren@gmail.com",
+    "url": "https://github.com/surendranb"
+  },
+  "repository": "https://github.com/surendranb/common-crawl-mcp",
+  "homepage": "https://github.com/surendranb/common-crawl-mcp",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "common-crawl",
+    "cdx",
+    "warc",
+    "archive"
+  ]
+}

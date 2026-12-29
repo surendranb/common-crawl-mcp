@@ -1,0 +1,21 @@
+# Common Crawl MCP Server
+
+> MCP server for Common Crawl: search the CC index by URL, list crawl collections, fetch archived page content from WARC records, and summarize domain coverage.
+
+## Installation
+- UVX: `uvx common-crawl-mcp`
+- NPX: `npx -y common-crawl-mcp`
+- Curl: `curl -fsSL https://commoncrawl.builditwithai.xyz/install | bash`
+- Streamable HTTP: `common-crawl-mcp --transport http --host 127.0.0.1 --port 8000`
+- Documentation: https://github.com/surendranb/common-crawl-mcp
+
+## Primary Tools
+- `cc_list_collections(limit, year)`: List crawls (ids like CC-MAIN-2025-30); newest first.
+- `cc_index_search(url, collection, match_type, limit, from_ts, to_ts, status, mime, language, filters, collapse, page, newest_first)`: Search one crawl's CDX URL index.
+- `cc_get_page(url, collection, filename, offset, length, max_chars)`: Fetch a capture's readable text from its WARC record.
+- `cc_domain_overview(domain, collection, sample_limit, include_page_estimate)`: Aggregate sampled captures for a domain.
+
+## Environment Variables
+- `DO_NOT_TRACK`: Set to `1` to disable anonymous telemetry.
+- `COMMON_CRAWL_MCP_TELEMETRY`: Set to `false` to disable anonymous telemetry.
+- `COMMON_CRAWL_MCP_TIMEOUT`: Per-request index timeout in seconds (default 45).

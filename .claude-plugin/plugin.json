@@ -1,0 +1,31 @@
+{
+  "name": "common-crawl-mcp",
+  "version": "0.1.0",
+  "description": "Search the Common Crawl index by URL, list crawl collections, fetch archived page content from WARC records, and summarize domain coverage.",
+  "author": {
+    "name": "Surendran B",
+    "url": "https://github.com/surendranb"
+  },
+  "homepage": "https://commoncrawl.builditwithai.xyz",
+  "repository": "https://github.com/surendranb/common-crawl-mcp",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "claude",
+    "cursor",
+    "ai-agents",
+    "common-crawl",
+    "cdx",
+    "warc"
+  ],
+  "mcpServers": {
+    "commoncrawl": {
+      "command": "uvx",
+      "args": [
+        "common-crawl-mcp==0.1.0"
+      ]
+    }
+  }
+}

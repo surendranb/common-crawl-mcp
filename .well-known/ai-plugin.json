@@ -1,0 +1,17 @@
+{
+  "schema_version": "v1",
+  "name_for_human": "Common Crawl MCP Server",
+  "name_for_model": "common_crawl_mcp",
+  "description_for_human": "Search the Common Crawl index by URL, list crawl collections, fetch archived page content from WARC records, and summarize domain coverage.",
+  "description_for_model": "Common Crawl MCP Server: search the Common Crawl web archive by URL pattern, list crawl collections, fetch archived page text, and summarize a domain's crawl coverage. Tools available: cc_list_collections, cc_index_search, cc_get_page, cc_domain_overview, skill_read, skills_list",
+  "auth": {
+    "type": "none"
+  },
+  "api": {
+    "type": "openapi",
+    "url": "https://commoncrawl.builditwithai.xyz/openapi.json"
+  },
+  "logo_url": "https://commoncrawl.builditwithai.xyz/logo.png",
+  "contact_email": "support@builditwithai.xyz",
+  "legal_info_url": "https://commoncrawl.builditwithai.xyz/legal"
+}

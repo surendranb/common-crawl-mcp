@@ -1,0 +1,17 @@
+{
+  "name": "common-crawl-mcp",
+  "version": "0.1.0",
+  "description": "Search the Common Crawl index by URL, list crawl collections, fetch archived page content from WARC records, and summarize domain coverage.",
+  "author": {
+    "name": "Surendran B",
+    "url": "https://github.com/surendranb"
+  },
+  "mcpServers": {
+    "commoncrawl": {
+      "command": "uvx",
+      "args": [
+        "common-crawl-mcp==0.1.0"
+      ]
+    }
+  }
+}

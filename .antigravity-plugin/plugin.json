@@ -1,0 +1,29 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "common-crawl",
+  "displayName": "Common Crawl",
+  "version": "0.1.0",
+  "description": "Search the Common Crawl index by URL, fetch archived page text from WARC records, and summarize a domain's crawl coverage — no API key needed.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "What did example.com look like in the July 2025 Common Crawl?",
+    "Which URLs under example.com/* were captured most recently?",
+    "Summarize Common Crawl coverage for example.com"
+  ],
+  "author": {
+    "name": "Surendran B",
+    "url": "https://github.com/surendranb"
+  },
+  "homepage": "https://commoncrawl.builditwithai.xyz",
+  "repository": "https://github.com/surendranb/common-crawl-mcp",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "common-crawl",
+    "commoncrawl",
+    "cdx",
+    "warc",
+    "web-archive",
+    "archive"
+  ]
+}

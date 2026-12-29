@@ -1,0 +1,19 @@
+{
+  "name": "common-crawl-mcp",
+  "owner": {
+    "name": "Surendran B",
+    "url": "https://github.com/surendranb"
+  },
+  "metadata": {
+    "description": "Search the Common Crawl index by URL, list crawl collections, fetch archived page content from WARC records, and summarize domain coverage.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "common-crawl-mcp",
+      "source": "./",
+      "description": "MCP server for Common Crawl: index search, collections, archived page text and domain coverage.",
+      "strict": false
+    }
+  ]
+}

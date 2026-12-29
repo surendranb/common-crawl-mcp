@@ -1,0 +1,40 @@
+{
+  "name": "common-crawl-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for Common Crawl: search the CC index by URL, list crawl collections, fetch archived page content (WARC), and summarize domain coverage — via NPX. Spawns the Python package through uvx with full stdio passthrough.",
+  "main": "bin/index.js",
+  "bin": {
+    "common-crawl-mcp": "bin/index.js",
+    "common-crawl-mcp-server": "bin/index.js"
+  },
+  "mcpName": "io.github.surendranb/common-crawl-mcp",
+  "scripts": {
+    "test": "node bin/index.js --help"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "common-crawl",
+    "commoncrawl",
+    "cdx",
+    "warc",
+    "web-archive",
+    "ai-agent",
+    "anthropic",
+    "claude",
+    "claude-code"
+  ],
+  "author": "Surendran B <reachsuren@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/surendranb/common-crawl-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/surendranb/common-crawl-mcp/issues"
+  },
+  "homepage": "https://commoncrawl.builditwithai.xyz",
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
