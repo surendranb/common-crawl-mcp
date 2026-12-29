@@ -5,7 +5,7 @@
 
 [![CI](https://github.com/surendranb/common-crawl-mcp/actions/workflows/package-checks.yml/badge.svg)](https://github.com/surendranb/common-crawl-mcp/actions)
 [![PyPI version](https://img.shields.io/pypi/v/common-crawl-mcp.svg?style=flat-square&color=blue)](https://pypi.org/project/common-crawl-mcp/)
-[![npm version](https://img.shields.io/npm/v/common-crawl-mcp.svg?style=flat-square&color=red)](https://www.npmjs.com/package/common-crawl-mcp)
+[![npm version](https://img.shields.io/npm/v/@surendranb/common-crawl-mcp.svg?style=flat-square&color=red)](https://www.npmjs.com/package/@surendranb/common-crawl-mcp)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square)](LICENSE)
 
 Common Crawl publishes a monthly snapshot of the public web — 130+ crawl collections
@@ -29,7 +29,7 @@ curl -fsSL "https://commoncrawl.builditwithai.xyz/install" | bash
 
 # Or run directly via your preferred runtime:
 uvx common-crawl-mcp
-npx -y common-crawl-mcp
+npx -y @surendranb/common-crawl-mcp
 
 # Or serve streamable HTTP:
 common-crawl-mcp --transport http --host 127.0.0.1 --port 8000

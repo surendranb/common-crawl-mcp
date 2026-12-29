@@ -11,4 +11,4 @@ All notable changes to `common-crawl-mcp` are documented here.
 - Retry with backoff, request throttling, memory + disk caching with stale fallback, error objects with `error_class` and recovery hints.
 - Skills-over-MCP extension (`skills/list`, `skill://<name>/SKILL.md`) with `setup`, `index-search`, `page-fetch`, `interpreting-errors` playbooks, plus `skills_list` / `skill_read` fallback tools.
 - Anonymous opt-out telemetry, `check_for_updates`, workflow prompts, stdio and streamable-HTTP transports.
-- npm bridge, server.json (official MCP Registry), Claude/Cursor/Antigravity/Devin/Gemini plugin manifests, CI and release workflows.
+- npm bridge published as `@surendranb/common-crawl-mcp`, server.json (official MCP Registry), Claude/Cursor/Antigravity/Devin/Gemini plugin manifests, CI and release workflows.

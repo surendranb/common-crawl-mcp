@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.surendranb/common-crawl-mcp",
   "title": "Common Crawl",
-  "description": "Search the Common Crawl index by URL, list crawl collections, fetch archived page content from WARC records, and summarize domain coverage.",
+  "description": "Search the Common Crawl index, list crawls, fetch archived pages, and summarize domains.",
   "repository": {
     "url": "https://github.com/surendranb/common-crawl-mcp",
     "source": "github"

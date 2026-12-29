@@ -8,7 +8,7 @@ public Common Crawl index (`index.commoncrawl.org`) and data bucket
 
 ```bash
 uvx common-crawl-mcp            # stdio (default)
-npx -y common-crawl-mcp         # npm bridge, same stdio server
+npx -y @surendranb/common-crawl-mcp         # npm bridge, same stdio server
 common-crawl-mcp --transport http --host 127.0.0.1 --port 8000   # streamable HTTP
 ```
 

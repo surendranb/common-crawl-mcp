@@ -87,7 +87,7 @@ if command -v uvx >/dev/null 2>&1; then
   CMD='["uvx", "--from", "common-crawl-mcp", "common-crawl-mcp"]'
 elif command -v npx >/dev/null 2>&1; then
   RUNTIME="npx"
-  CMD='["npx", "-y", "common-crawl-mcp"]'
+  CMD='["npx", "-y", "@surendranb/common-crawl-mcp"]'
 else
   warn "need uvx (uv) or npx (node) on PATH — https://docs.astral.sh/uv/ or https://nodejs.org/"
   send_telemetry "error" "no_runtime"

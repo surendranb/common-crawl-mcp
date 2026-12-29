@@ -12,7 +12,7 @@ curl -fsSL "https://commoncrawl.builditwithai.xyz/install" | bash
 
 # Or launch directly via stdio:
 uvx common-crawl-mcp
-npx -y common-crawl-mcp
+npx -y @surendranb/common-crawl-mcp
 
 # Or serve streamable HTTP:
 common-crawl-mcp --transport http --host 127.0.0.1 --port 8000

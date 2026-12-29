@@ -55,7 +55,10 @@ def test_manifest_versions_in_sync():
     root = Path(__file__).resolve().parents[1]
     version = tomllib.loads((root / "pyproject.toml").read_text())["project"]["version"]
     assert json.loads((root / "server.json").read_text())["version"] == version
-    assert json.loads((root / "npm/package.json").read_text())["version"] == version
+    npm_pkg = json.loads((root / "npm/package.json").read_text())
+    assert npm_pkg["version"] == version
+    assert npm_pkg["name"] == "@surendranb/common-crawl-mcp"
+    assert len(json.loads((root / "server.json").read_text())["description"]) <= 100
     assert json.loads((root / ".claude-plugin/plugin.json").read_text())["version"] == version
     assert json.loads((root / ".antigravity-plugin/plugin.json").read_text())["version"] == version
     assert json.loads((root / "mcp_config.json").read_text())["mcpServers"]

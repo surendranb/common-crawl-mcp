@@ -4,7 +4,7 @@
 
 ## Installation
 - UVX: `uvx common-crawl-mcp`
-- NPX: `npx -y common-crawl-mcp`
+- NPX: `npx -y @surendranb/common-crawl-mcp`
 - Curl: `curl -fsSL https://commoncrawl.builditwithai.xyz/install | bash`
 - Streamable HTTP: `common-crawl-mcp --transport http --host 127.0.0.1 --port 8000`
 - Documentation: https://github.com/surendranb/common-crawl-mcp
