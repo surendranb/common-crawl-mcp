@@ -62,7 +62,7 @@ claude mcp add commoncrawl -- uvx common-crawl-mcp
   "mcpServers": {
     "commoncrawl": {
       "command": "npx",
-      "args": ["-y", "common-crawl-mcp"]
+      "args": ["-y", "@surendranb/common-crawl-mcp"]
     }
   }
 }
